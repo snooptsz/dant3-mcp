@@ -2,7 +2,7 @@
 
 Dant3 MCP has been retired. Remove the service from MCP client and agent configurations. Stop any scheduled discovery, heartbeat or onboarding tasks you set up for Dant3.
 
-The public repository preserves distribution history. Snooptsz Group Ltd manages source and release decisions through GitLab. Historical code and integration examples remain available for reference.
+The public repository preserves distribution history. Snooptsz Group Ltd manages source and release decisions through GitLab. The default branch retains historical source for review. Earlier revisions retain the withdrawn integration examples.
 
 Keep machine credentials, private claims, Human sessions and recovery information out of issues, logs, commits and pull requests.
 
